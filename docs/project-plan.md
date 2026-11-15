@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-13 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [b4c2611] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-006, its schedule row, scope coverage, dependency, risks and Gantt entries, the No-Go rule and a closed issue; gave the planning assumptions their source; brought the open issues about the wiki publication and the CI runner up to date; recorded which documents keep the domain it; set the domain to education; reviewed in autonomous mode, not independent | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-006, its schedule row, scope coverage, dependency, risks and Gantt entries, the No-Go rule and a closed issue; gave the planning assumptions their source; brought the open issues about the wiki publication and the CI runner up to date; recorded which documents keep the domain it; set the domain to education; reviewed in autonomous mode, not independent | [d120b25] |
 
 ---
 
@@ -115,3 +115,4 @@ beyond the end date of 2026-10-19. A No-Go on [MIL-006] leaves the program and t
 [MIL-006]: ./milestones/mil-006-framework-baseline.md
 [RC-013]: ./sqa/reviews/rc-013-mil-001-workflow.md
 [Milestone-6]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/milestone/541
+[d120b25]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/commit/d120b25a3c12d62969f53666899f123ed177974d

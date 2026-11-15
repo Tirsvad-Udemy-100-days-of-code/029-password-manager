@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-13 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version | [b4c2611] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 6, success criterion 7, a scope item, a risk, assumptions and constraints for the baseline milestone MIL-006; added the duration constraint that PP-001 cites; recorded the change of the domain from IT to education; added the link definition of PP-001 and MIL-006; reviewed in autonomous mode, not independent | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 6, success criterion 7, a scope item, a risk, assumptions and constraints for the baseline milestone MIL-006; added the duration constraint that PP-001 cites; recorded the change of the domain from IT to education; added the link definition of PP-001 and MIL-006; reviewed in autonomous mode, not independent | [d120b25] |
 
 ---
 
@@ -177,3 +177,4 @@ Proceed — the scope is small, the risks have mitigations and the result is use
 [b4c2611]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/commit/b4c26115f240097da76782a8e84a5367198226b5
 [PP-001]: ./project-plan.md
 [MIL-006]: ./milestones/mil-006-framework-baseline.md
+[d120b25]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/commit/d120b25a3c12d62969f53666899f123ed177974d
