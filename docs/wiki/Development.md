@@ -1,4 +1,4 @@
-**English** | [Dansk](Development.da) | [Bahasa Malaysia](Development.ms)
+**English** · [Dansk](Development-da) · [Bahasa Melayu](Development-ms)
 
 # Development
 
@@ -7,7 +7,7 @@
 - `src/mypass/`: the application
 - `tests/`: pytest tests
 - `docs/`: project documents, ADR and screenshots
-- `wiki/`: the sources of this wiki
+- `docs/wiki/`: the sources of this wiki
 
 ## Run the tests
 
@@ -30,7 +30,7 @@ doxygen Doxyfile
 
 ## Wiki publishing
 
-The pages in `wiki/` are published to this wiki automatically when a change reaches `main` (workflow `.gitea/workflows/publish-wiki.yml`). Edit the files in `wiki/`, not the wiki pages in the web interface: pages that are not in `wiki/` are deleted.
+The pages in `docs/wiki/` are published to this wiki when a change to them is merged to `main`, by a scoped workflow that the git host delivers to the repository (`publish-wiki-pages.yml` of `TirSystem/git-workflows`); the repository has no workflow of its own for it. Edit the files in `docs/wiki/`, not the pages in the web interface: pages that exist only in the wiki are kept.
 
 ## Design decision
 

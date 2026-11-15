@@ -1,4 +1,4 @@
-[English](Development) | [Dansk](Development.da) | **Bahasa Malaysia**
+[English](Development) · [Dansk](Development-da) · **Bahasa Melayu**
 
 # Pembangunan
 
@@ -7,7 +7,7 @@
 - `src/mypass/`: aplikasi
 - `tests/`: ujian pytest
 - `docs/`: dokumen projek, ADR dan tangkapan skrin
-- `wiki/`: sumber wiki ini
+- `docs/wiki/`: sumber wiki ini
 
 ## Jalankan ujian
 
@@ -30,7 +30,7 @@ doxygen Doxyfile
 
 ## Penerbitan wiki
 
-Halaman dalam `wiki/` diterbitkan ke wiki ini secara automatik apabila perubahan sampai ke `main` (aliran kerja `.gitea/workflows/publish-wiki.yml`). Sunting fail dalam `wiki/`, bukan halaman wiki dalam antara muka web: halaman yang tiada dalam `wiki/` akan dipadam.
+Halaman dalam `docs/wiki/` diterbitkan ke wiki ini apabila perubahan padanya digabungkan ke `main`, oleh aliran kerja berskop yang dihantar oleh hos git kepada repositori (`publish-wiki-pages.yml` daripada `TirSystem/git-workflows`); repositori tidak mempunyai aliran kerja sendiri untuk itu. Sunting fail dalam `docs/wiki/`, bukan halaman dalam antara muka web: halaman yang hanya wujud dalam wiki dikekalkan.
 
 ## Keputusan reka bentuk
 

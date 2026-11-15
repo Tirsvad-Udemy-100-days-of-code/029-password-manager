@@ -1,16 +1,16 @@
-[English](Installation) | **Dansk** | [Bahasa Malaysia](Installation.ms)
+**English** · [Dansk](Installation-da) · [Bahasa Melayu](Installation-ms)
 
 # Installation
 
-## Krav
+## Requirements
 
-- Python 3.13 eller nyere.
-- Tkinter (følger med Python på Windows og macOS fra python.org; en pakke på Debian).
-- Git til at klone repositoryet.
+- Python 3.13 or newer.
+- Tkinter (included with Python on Windows and macOS from python.org; a package on Debian).
+- Git, to clone the repository.
 
-## Opsætning
+## Set up
 
-Klon repositoryet og opret et virtuelt miljø med navnet `.venv`:
+Clone the repository and create a virtual environment named `.venv`:
 
 ### Windows PowerShell
 
@@ -46,9 +46,9 @@ python -m pip install --upgrade pip
 python -m pip install -e .
 ```
 
-## Kør
+## Run
 
-Start programmet med en af kommandoerne:
+Start the application with either command:
 
 ```bash
 python -m mypass

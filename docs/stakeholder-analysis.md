@@ -4,14 +4,15 @@
 | Key | Value |
 | --- | --- |
 | ID | SA-001 |
-| CrossReference | [BC-001] |
+| CrossReference | [BC-001], [MIL-006] |
 | Language | en |
-| Domain | it |
+| Domain | education |
 
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-13 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version | [b4c2611] |
+| 2026-10-13 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version | [b4c2611] |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added concern IDs CN-001 to CN-006 (QC-SA-001 criterion 9), the baseline concern CN-007, the baseline milestone in the communication table and a conflict about the stand-in reviewer; set the domain to education; reviewed in autonomous mode, not independent | pending |
 
 ---
 
@@ -40,14 +41,15 @@ grid and maps each concern to a FURPS+ (Functionality, Usability, Reliability, P
 
 ## Primary Concerns and FURPS+ Mapping
 
-| ID | Concern | FURPS+ attribute |
-| --- | --- | --- |
-| S01 | Assignment is complete and passes its own tests | Functionality |
-| S01 | Work follows the planning-first process | Supportability |
-| S02 | Assignment function names (`generate_password`, `save`) are used | Functionality |
-| S02 | Code is readable and runs after following the README | Usability |
-| S03 | Repository explains itself in seconds | Usability |
-| S03 | No runtime dependencies to install | Supportability |
+| Concern ID | Stakeholder | Concern | FURPS+ attribute |
+| --- | --- | --- | --- |
+| CN-001 | S01 | Assignment is complete and passes its own tests | Functionality |
+| CN-002 | S01 | Work follows the planning-first process | Supportability |
+| CN-003 | S02 | Assignment function names (`generate_password`, `save`) are used | Functionality |
+| CN-004 | S02 | Code is readable and runs after following the README | Usability |
+| CN-005 | S03 | Repository explains itself in seconds | Usability |
+| CN-006 | S03 | No runtime dependencies to install | Supportability |
+| CN-007 | S01 | The project follows the common baseline of the framework, with the wiki in the framework's shape | Supportability |
 
 ## Communication Requirements
 
@@ -56,6 +58,7 @@ grid and maps each concern to a FURPS+ (Functionality, Usability, Reliability, P
 | S01 | Chat and pull request review | Per milestone | Accepted plan, review records, run summary | All |
 | S02 | README and wiki (en, da, ms) | Once per release | Run and test instructions, screenshots | Documentation milestone |
 | S03 | Repository description, topics, README | Once | Repository metadata | Documentation milestone |
+| S01 | Pull request on the git host and end-of-run summary in chat | Once, for the baseline milestone | Documents, wiki and review records to read, and the stand-in decisions | [MIL-006] |
 
 ## Conflicting Interests and Mitigations
 
@@ -63,6 +66,7 @@ grid and maps each concern to a FURPS+ (Functionality, Usability, Reliability, P
 | --- | --- | --- |
 | The lecture uses `pyperclip`, but viewers want no runtime dependencies | S02, S03 | Use Tkinter's clipboard; record the decision in an Architecture Decision Record (ADR) |
 | Assignment structure is one script, but the course asks for `src/` and `tests/` | S02, S01 | Keep the assignment's function names and split user interface (UI) from logic in modules |
+| The documents of the baseline milestone are accepted by an AI stand-in for S01, so that review is not independent | S01 | S01 authorised the stand-in for the baseline milestone only; every review record says `Mode: autonomous, not independent`, and the end-of-run summary lists each stand-in decision so that S01 can challenge it |
 
 ## Traceability Analysis
 
@@ -70,15 +74,17 @@ grid and maps each concern to a FURPS+ (Functionality, Usability, Reliability, P
 
 | Stakeholder | Concern | Business Case objective |
 | --- | --- | --- |
-| S01 | Complete, tested assignment | Objectives 1 to 5 of [BC-001] |
-| S02 | Runnable, readable code with documentation | Objectives 2, 4 and 5 of [BC-001] |
-| S03 | Repository description, topics and README | Objective 5 of [BC-001] |
+| S01 | Complete, tested assignment (CN-001, CN-002) | Objectives 1 to 5 of [BC-001] |
+| S02 | Runnable, readable code with documentation (CN-003, CN-004) | Objectives 2, 4 and 5 of [BC-001] |
+| S03 | Repository description, topics and README (CN-005, CN-006) | Objective 5 of [BC-001] |
+| S01 | The project follows the common baseline of the framework (CN-007) | Objective 6 of [BC-001] |
 
 ## Sign-Off
 
-Pending the review of S01 (stand-in review in autonomous mode).
+Pending the review of S01 (stand-in review in autonomous mode). The changes of the baseline milestone were reviewed by the AI stand-in for S01 in the review record of this document (Go), autonomous, not independent; the sign-off stays pending until S01 confirms.
 
 ---
 
 [BC-001]: ./business-case.md
 [b4c2611]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/commit/b4c26115f240097da76782a8e84a5367198226b5
+[MIL-006]: ./milestones/mil-006-framework-baseline.md

@@ -1,16 +1,16 @@
-[English](Installation) | [Dansk](Installation.da) | **Bahasa Malaysia**
+[English](Installation) · **Dansk** · [Bahasa Melayu](Installation-ms)
 
-# Pemasangan
+# Installation
 
-## Keperluan
+## Krav
 
-- Python 3.13 atau lebih baharu.
-- Tkinter (disertakan dengan Python di Windows dan macOS dari python.org; sebuah pakej di Debian).
-- Git untuk mengklon repositori.
+- Python 3.13 eller nyere.
+- Tkinter (følger med Python på Windows og macOS fra python.org; en pakke på Debian).
+- Git til at klone repositoryet.
 
-## Persediaan
+## Opsætning
 
-Klon repositori dan cipta persekitaran maya bernama `.venv`:
+Klon repositoryet og opret et virtuelt miljø med navnet `.venv`:
 
 ### Windows PowerShell
 
@@ -46,9 +46,9 @@ python -m pip install --upgrade pip
 python -m pip install -e .
 ```
 
-## Jalankan
+## Kør
 
-Mulakan aplikasi dengan salah satu arahan:
+Start programmet med en af kommandoerne:
 
 ```bash
 python -m mypass

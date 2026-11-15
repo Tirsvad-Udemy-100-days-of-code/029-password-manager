@@ -2,7 +2,7 @@
 # Read by pip, setuptools and pytest. Decision record: docs/milestones/mil-001-baseline-and-tooling.md
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -19,6 +19,11 @@ keywords = ["tkinter", "password-manager", "password-generator", "100-days-of-co
 dependencies = []
 
 [project.optional-dependencies]
+[project.urls]
+Repository = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager"
+Documentation = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/wiki"
+"Issue tracker" = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/issues"
+
 # Pinned: tests (pytest), workflow checks (PyYAML, yamllint), lint and types (ruff, mypy).
 dev = [
     "pytest==9.1.1",

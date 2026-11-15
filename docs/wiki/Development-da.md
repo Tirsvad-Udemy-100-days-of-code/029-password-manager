@@ -1,4 +1,4 @@
-[English](Development) | **Dansk** | [Bahasa Malaysia](Development.ms)
+[English](Development) · **Dansk** · [Bahasa Melayu](Development-ms)
 
 # Udvikling
 
@@ -7,7 +7,7 @@
 - `src/mypass/`: programmet
 - `tests/`: pytest-tests
 - `docs/`: projektdokumenter, ADR og skærmbilleder
-- `wiki/`: kilderne til denne wiki
+- `docs/wiki/`: kilderne til denne wiki
 
 ## Kør testene
 
@@ -30,7 +30,7 @@ doxygen Doxyfile
 
 ## Udgivelse af wikien
 
-Siderne i `wiki/` udgives automatisk til denne wiki, når en ændring når `main` (workflow `.gitea/workflows/publish-wiki.yml`). Ret filerne i `wiki/`, ikke wiki-siderne i webgrænsefladen: sider, der ikke findes i `wiki/`, bliver slettet.
+Siderne i `docs/wiki/` udgives til denne wiki, når en ændring af dem er flettet ind i `main`, af et scoped workflow, som git-værten leverer til repositoriet (`publish-wiki-pages.yml` fra `TirSystem/git-workflows`); repositoriet har ikke noget eget workflow til det. Ret filerne i `docs/wiki/`, ikke siderne i webgrænsefladen: sider, der kun findes i wikien, bliver bevaret.
 
 ## Designbeslutning
 

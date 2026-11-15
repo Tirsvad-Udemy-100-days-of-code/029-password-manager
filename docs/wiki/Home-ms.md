@@ -1,4 +1,4 @@
-[English](Home) | [Dansk](Home.da) | **Bahasa Malaysia**
+[English](Home) · [Dansk](Home-da) · **Bahasa Melayu**
 
 # Utama
 
@@ -18,6 +18,6 @@ MyPass ialah pengurus kata laluan desktop kecil yang dibuat dengan Python dan Tk
 
 ## Baca lagi
 
-[Pemasangan](Installation.ms) · [Penggunaan](Usage.ms) · [Pembangunan](Development.ms)
+[Pemasangan](Installation-ms) · [Penggunaan](Usage-ms) · [Pembangunan](Development-ms) · [Dokumen Projek](Project-Documents-ms)
 
 [Repositori](https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager)

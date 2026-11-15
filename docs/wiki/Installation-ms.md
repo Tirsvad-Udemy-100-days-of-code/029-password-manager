@@ -1,16 +1,16 @@
-**English** | [Dansk](Installation.da) | [Bahasa Malaysia](Installation.ms)
+[English](Installation) · [Dansk](Installation-da) · **Bahasa Melayu**
 
-# Installation
+# Pemasangan
 
-## Requirements
+## Keperluan
 
-- Python 3.13 or newer.
-- Tkinter (included with Python on Windows and macOS from python.org; a package on Debian).
-- Git, to clone the repository.
+- Python 3.13 atau lebih baharu.
+- Tkinter (disertakan dengan Python di Windows dan macOS dari python.org; sebuah pakej di Debian).
+- Git untuk mengklon repositori.
 
-## Set up
+## Persediaan
 
-Clone the repository and create a virtual environment named `.venv`:
+Klon repositori dan cipta persekitaran maya bernama `.venv`:
 
 ### Windows PowerShell
 
@@ -46,9 +46,9 @@ python -m pip install --upgrade pip
 python -m pip install -e .
 ```
 
-## Run
+## Jalankan
 
-Start the application with either command:
+Mulakan aplikasi dengan salah satu arahan:
 
 ```bash
 python -m mypass

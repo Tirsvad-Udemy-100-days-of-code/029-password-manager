@@ -1,4 +1,4 @@
-**English** | [Dansk](Usage.da) | [Bahasa Malaysia](Usage.ms)
+**English** · [Dansk](Usage-da) · [Bahasa Melayu](Usage-ms)
 
 # Usage
 
