@@ -1,4 +1,4 @@
-**English** | [Dansk](Home.da) | [Bahasa Malaysia](Home.ms)
+**English** · [Dansk](Home-da) · [Bahasa Melayu](Home-ms)
 
 # Home
 
@@ -18,6 +18,6 @@ MyPass is a small desktop password manager made with Python and Tkinter, as Day 
 
 ## Read more
 
-[Installation](Installation) · [Usage](Usage) · [Development](Development)
+[Installation](Installation) · [Usage](Usage) · [Development](Development) · [Project Documents](Project-Documents)
 
 [Repository](https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager)

@@ -25,8 +25,8 @@ clipboard. It has no runtime dependencies: only the Python standard library.
 ![A generated password](docs/images/mypass-generated.png)
 
 The wiki is available in [English][wiki], [Dansk][wiki-da] and [Bahasa Malaysia][wiki-ms].
-Its pages live in `wiki/` and are published automatically when a change reaches `main`
-(`.gitea/workflows/publish-wiki.yml`).
+Its pages live in `docs/wiki/` and are published to the host's wiki when a change to them is
+merged to `main`.
 
 ### Project layout
 
@@ -35,14 +35,16 @@ src/mypass/        the application: constants, password generator, storage, wind
 src/main.py        start script (python src/main.py)
 tests/             pytest tests
 docs/              project documents (business case, plan, milestones, reviews, ADR), images
-wiki/              sources of the wiki in English, Danish and Bahasa Malaysia
-.gitea/workflows/  continuous integration and wiki publishing
+docs/wiki/         sources of the wiki in English, Danish and Bahasa Malaysia
+.gitea/workflows/  continuous integration
+.editorconfig      editor settings of the framework baseline
+.env.example       placeholders for the tokens of the framework scripts
 pyproject.toml     project configuration
 Doxyfile           Doxygen configuration
 ```
 
-The project follows the planning-first process of the SQA and QC framework in
-`framework/`; see the project documents in the appendix.
+The project follows the planning-first process of the software quality assurance (SQA) and
+quality control (QC) framework; see the project documents in the appendix.
 
 ## 📋 Requirements
 
@@ -162,15 +164,12 @@ The documents a newcomer needs, in reading order.
 
 | Document | What it tells you |
 | --- | --- |
-| [AGENTS.md][agents] | The rules AI agents follow in this repository |
 | [Business Case][BC-001] | Why the project exists, its scope and success criteria |
 | [Stakeholder Analysis][SA-001] | Who is involved; the stakeholder IDs used for owners and reviewers |
 | [Project Plan][PP-001] | The gateways and their schedule |
 | [Milestones][milestones] | One document per gateway: Go/No-Go criteria and tasks |
 | [Artifact registry][registry] | Where each artifact type lives, the next version, the PO language and domain |
 | [Traceability matrix][TM-001] | How the artifacts link and when each was last reviewed |
-| [Framework README][framework-readme] | The framework this project uses |
-| [Framework changelog][framework-changelog] | What changed in each framework release |
 
 ---
 
@@ -180,12 +179,9 @@ The documents a newcomer needs, in reading order.
 [repository]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager
 [documentation]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/wiki
 [issues]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/issues
-[agents]: ./AGENTS.md
 [BC-001]: ./docs/business-case.md
 [SA-001]: ./docs/stakeholder-analysis.md
 [PP-001]: ./docs/project-plan.md
 [milestones]: ./docs/milestones/
 [registry]: ./docs/artifact-registry.md
 [TM-001]: ./docs/sqa/traceability-matrix.md
-[framework-readme]: ./framework/README.md
-[framework-changelog]: ./framework/CHANGELOG.md

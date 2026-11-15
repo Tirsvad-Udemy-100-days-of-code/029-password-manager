@@ -4,14 +4,15 @@
 | Key | Value |
 | --- | --- |
 | ID | BC-001 |
-| CrossReference | [SA-001], [UCD-001] |
+| CrossReference | [SA-001], [UCD-001], [PP-001], [MIL-006] |
 | Language | en |
-| Domain | it |
+| Domain | education |
 
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-13 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version | [b4c2611] |
+| 2026-10-13 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version | [b4c2611] |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 6, success criterion 7, a scope item, a risk, assumptions and constraints for the baseline milestone MIL-006; added the duration constraint that PP-001 cites; recorded the change of the domain from IT to education; added the link definition of PP-001 and MIL-006; reviewed in autonomous mode, not independent | [d120b25] |
 
 ---
 
@@ -23,7 +24,8 @@ Tkinter as Day 29 of Udemy's "100 Days of Code: The Complete Python Pro Bootcamp
 It lets the user store a website, an email and a password, generate a strong
 random password with one click, and copy it to the clipboard. The project is
 delivered as a readable, runnable, tested and documented repository so that
-other course participants and GitHub visitors can learn from it. The
+other course participants and GitHub visitors can learn from it. A
+later milestone, [MIL-006], brings the finished project to the baseline of the framework. The
 recommendation is to proceed.
 
 ## Methodological and Standards Foundation
@@ -61,6 +63,7 @@ solution they can compare with their own.
    refuse to save when the website or password is empty.
 5. Ship the project with tests (pytest), a README, a Doxygen configuration, continuous integration (CI),
    and a wiki in English, Danish and Bahasa Malaysia with screenshots.
+6. Bring the finished project to the common baseline of the framework: the adopted framework release, the wiki in the framework's shape, complete licence metadata and review records for every changed document ([MIL-006]).
 
 ## Scope
 
@@ -72,6 +75,7 @@ solution they can compare with their own.
   Python `.gitignore`, local `.venv` instructions, Doxyfile.
 - README and a three-language wiki with screenshots.
 - Repository description and topics on the git host.
+- The baseline milestone [MIL-006]: framework release, wiki in `docs/wiki/` in the framework's shape, README in the framework template, licence metadata, review records and the updated traceability matrix. It changes no behaviour of the program.
 
 ### Out of Scope
 
@@ -79,6 +83,7 @@ solution they can compare with their own.
   (later course days).
 - Packaging for distribution (installers, PyPI).
 - Mobile or web versions.
+- Any change to `src/` or `tests/` in the baseline milestone [MIL-006].
 
 ## Expected Benefits
 
@@ -108,6 +113,7 @@ standard.
 | 4 | Required entries saved only when complete | 0 rows written with an empty website or password | pytest |
 | 5 | Documentation complete | README sections of the template, wiki pages in 3 languages, at least 1 screenshot each | `check-readme.sh`, file review |
 | 6 | Repository metadata | Description and at least 5 topics set | git host application programming interface (API) |
+| 7 | The baseline milestone is done (objective 6) | Wiki pages in 3 languages in `docs/wiki/`, `framework/scripts/check-readme.sh` exits with code 0, 100 % of the checks required on the pull request of [MIL-006] pass | Files in `docs/wiki/`, the script exit code and the pull request status on the git host |
 
 ## Risks
 
@@ -118,6 +124,7 @@ standard.
 | Token leaks through `.env` | Account compromise | `.env` stays untracked and in `.gitignore`; it is never imported or tested by the project |
 | Plain-text `data.txt` stores passwords | Secrets exposed | Out of scope for this day; README states the limitation and `data.txt` is git-ignored |
 | Wiki translations drift apart | Inconsistent documentation | One page structure per language, reviewed together |
+| The documents of the baseline milestone [MIL-006] are reviewed by an AI stand-in for S01 | A defect is missed because the review is not independent | Every review record of the baseline says `Mode: autonomous, not independent`, and the end-of-run summary lists it for challenge |
 
 ## Assumptions
 
@@ -127,6 +134,8 @@ standard.
 - "Python greater than 3.13" is read as Python 3.13 or newer (`>=3.13`), the
   version installed on the development machine.
 - The clipboard can be filled with Tkinter's own clipboard methods, so
+- The baseline milestone [MIL-006] is finished within one week of its own start, 2026-11-16, by 2026-11-23. For that milestone only, an AI stand-in for S01 reviews and accepts the changed documents.
+- The domain of the Product Owner's documents is education, a course exercise project (S01's instruction for the baseline of the course projects); it was IT until [MIL-006]. Documents that [MIL-006] does not edit keep the domain `it` ([PP-001], Planning Assumptions).
   `pyperclip` from the lecture is not needed.
 
 ## Constraints
@@ -135,8 +144,10 @@ standard.
 - Source in `src/`, tests in `tests/`, documents in `docs/`.
 - Constants in `constants.py`; Doxygen-style comments in source.
 - No runtime dependencies unless needed.
+- Duration: the five gateways of the first plan are finished within one week, 2026-10-13 to 2026-10-19 ([PP-001]).
 - Supervised review is replaced by autonomous mode in this session: reviews are
   stand-in reviews and say so.
+- The baseline milestone [MIL-006] is the exception to the rule of one reviewer: S01 has authorised the assistant to commit, push, open the pull request and merge it in autonomous mode.
 
 ## Cost–Benefit Assessment
 
@@ -164,3 +175,6 @@ Proceed — the scope is small, the risks have mitigations and the result is use
 [SA-001]: ./stakeholder-analysis.md
 [UCD-001]: ./use-case-diagram.md
 [b4c2611]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/commit/b4c26115f240097da76782a8e84a5367198226b5
+[PP-001]: ./project-plan.md
+[MIL-006]: ./milestones/mil-006-framework-baseline.md
+[d120b25]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/029-password-manager/commit/d120b25a3c12d62969f53666899f123ed177974d
