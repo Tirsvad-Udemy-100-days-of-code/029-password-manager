@@ -58,7 +58,8 @@ env:
 
 jobs:
   test:
-    name: Run pytest
+    # the job's name has no space: the runner uses it as a DNS alias of the job container
+    name: pytest
     runs-on: mypass-ci
     timeout-minutes: 10
     permissions:
