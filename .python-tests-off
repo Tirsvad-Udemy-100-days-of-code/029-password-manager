@@ -1,0 +1,2 @@
+pyproject.toml is refused by setuptools (project.urls.dev must be a string); the tests run in this repository's own workflow.
+The scoped CI job python-tests (MIL-030 of TirSystem/git-workflows) skips a repository with this file; delete it to run the tests there.
